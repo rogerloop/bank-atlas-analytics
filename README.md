@@ -41,6 +41,7 @@ Proyecto realizado por el equipo 32.
 - scikit-learn
 - Git y GitHub
 
+
 ## Estado del proyecto
 
 Proyecto desarrollado dentro del Simulador Empresarial de IT Academy.
